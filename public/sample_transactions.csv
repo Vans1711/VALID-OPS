@@ -1,0 +1,351 @@
+order_id,customer_name,email,phone,country,order_date,payment_mode,amount,product_name
+100000,Priya Nair,priya84@company.co,0181590830,USA,2024-02-14,Net Banking,69.84,Office Chair
+100001,Emma Watson,emma81@yahoo.com,9099603082,India,2024-05-14,Debit Card,439.44,Monitor Arm
+100002,Emma Watson,emma48@yahoo.com,18190937,Singapore,2024-11-18,Net Banking,625.12,Webcam
+100003,Lucy Adams,lucy32@outlook.com,23194875749,UK,2024-02-04,Wallet,343.23,Desk Lamp
+100004,Grace Lim,grace86@gmail.com,18955597,UK,2024-02-09,Net Banking,562.18,Office Chair
+100005,James Wilson,james92@outlook.com,6507529170,USA,2024-04-25,UPI,116.53,Mechanical Keyboard
+100006,John Smith,,68426846563,UK,2024-03-03,Debit Card,133.77,Mechanical Keyboard
+100007,Tom Hardy,tom1@outlook.com,26859952,Singapore,2024-12-28,Wallet,760.93,Wireless Mouse
+100008,Rahul Mehta,rahul51@company.co,17603137215,UK,2024-10-02,Credit Card,15.18,Laptop Stand
+100000,Aarav Shah,aarav27@gmail.com,9624595711,USA,2024-08-15,Net Banking,394.81,Office Chair
+100010,Tom Hardy,tom89@company.co,2803852808,USA,2024-05-21,Credit Card,561.51,Monitor Arm
+100011,Lucy Adams,lucy69@yahoo.com,88539336,Singapore,2024-12-26,Debit Card,171.94,Webcam
+100012,Aarav Shah,aarav61@outlook.com,4395755131,India,2024-04-16,Debit Card,280.12,Webcam
+100013,Neha Verma,neha83@outlook.com,1163726516,India,2024-08-13,COD,758.24,Laptop Stand
+100014,Aarav Shah,aarav76@yahoo.com,72997528,Singapore,2024-09-05,Credit Card,26.18,Office Chair
+100015,Grace Lim,grace28@yahoo.com,04348395,Singapore,2024-05-18,Net Banking,669.84,Wireless Mouse
+100016,James Wilson,james65@company.co,2828807290,USA,2024-03-06,Debit Card,386.69,Office Chair
+100017,Neha Verma,neha72@gmail.com,0334018780,USA,2024-02-15,UPI,495.83,Mechanical Keyboard
+100018,Neha Verma,neha90@yahoo.com,84837261675,UK,2024-02-22,Debit Card,351.25,Mechanical Keyboard
+100019,Priya Nair,priya19@outlook.com,4273167232,India,2024-12-14,Wallet,331.99,USB-C Hub
+100020,John Smith,john3@outlook.com,5877065894,USA,2024-09-03,Credit Card,788.29,Mechanical Keyboard
+100021,John Smith,john35@outlook.com,0242646,India,2024-10-16,COD,271.73,Monitor Arm
+100022,Grace Lim,grace35@gmail.com,01419314,Singapore,2024-02-15,Credit Card,281.23,USB-C Hub
+100023,Priya Nair,priya68@gmail.com,3124023448,USA,2024-04-10,Net Banking,407.57,Laptop Stand
+100024,Tom Hardy,tom2@gmail.com,0883873716,India,2024-11-16,Wallet,670.17,USB-C Hub
+100025,David Brown,david44@yahoo.com,3265020146,USA,2024-03-02,Credit Card,537.2,USB-C Hub
+100026,Sara Khan,sara6@outlook.com,7224704558,USA,2024-06-08,Credit Card,773.05,Monitor Arm
+100027,Aarav Shah,aarav49@outlook.com,17483380,Singapore,2024-02-09,Credit Card,127.93,Wireless Mouse
+100028,Anjali Rao,anjali11@yahoo.com,9829657249,USA,2024-11-05,Credit Card,662.51,USB-C Hub
+100029,Aarav Shah,aarav11@yahoo.com,00251678,Singapore,2024-01-21,Credit Card,506.59,Mechanical Keyboard
+100030,James Wilson,james96@gmail.com,8818174143,India,2024-12-25,Debit Card,196.13,Webcam
+100031,John Smith,john88@company.co,40931925449,UK,2024-10-05,Credit Card,393.7,Webcam
+100032,David Brown,david38@company.co,8477718341,India,2024-08-01,UPI,375.29,Webcam
+100033,David Brown,david10@yahoo.com,91284529841,UK,2024-12-12,Debit Card,405.84,Webcam
+100034,Aarav Shah,aarav88@company.co,76426565,Singapore,2024-02-27,UPI,16.37,Desk Lamp
+100035,David Brown,david95@gmail.com,4451669156,India,2024-05-28,Credit Card,235.3,Wireless Mouse
+100036,Priya Nair,priya35@yahoo.com,6853560688,USA,2024-04-24,Credit Card,53.84,USB-C Hub
+100037,Anjali Rao,anjali7@company.co,82276544,Singapore,2024-05-24,COD,781.39,Monitor Arm
+100038,Anjali Rao,anjali72@company.co,61221387,Singapore,2024-09-08,Net Banking,726.41,Webcam
+100039,Sara Khan,sara23@gmail.com,58153549,Singapore,2024-04-01,COD,698.43,USB-C Hub
+100040,Rahul Mehta,rahul44@outlook.com,07495288,Singapore,2024-11-26,Debit Card,87.69,Mechanical Keyboard
+100041,Grace Lim,grace3@outlook.com,20679701687,UK,2024-08-08,Credit Card,190.68,Laptop Stand
+100042,James Wilson,james71@gmail.com,0023904,India,2024-11-14,COD,614.62,Office Chair
+100043,Rahul Mehta,rahul29@outlook.com,90084745,Singapore,2024-11-27,Debit Card,388.11,Mechanical Keyboard
+100044,Grace Lim,grace8@outlook.com,0376143653,India,2024-08-02,COD,280.37,USB-C Hub
+100045,David Brown,david38@gmail.com,81373433734,UK,2024-05-04,Wallet,404.18,Laptop Stand
+100046,Grace Lim,grace77@gmail.com,26030926002,UK,2024-07-15,COD,708.61,Office Chair
+100047,Kevin Tan,kevin24@yahoo.com,87046557,Singapore,2024-03-04,Credit Card,76.42,Office Chair
+100048,David Brown,david46@company.co,4610735873,India,2024-06-12,COD,719.14,Wireless Mouse
+100049,Rahul Mehta,rahul49@gmail.com,07104319,Singapore,2024-06-12,UPI,277.95,Wireless Mouse
+100050,Tom Hardy,tom1@outlook.com,9103177646,USA,2024-08-05,Net Banking,158.61,Monitor Arm
+100051,Sara Khan,sara41@outlook.com,75918362,Singapore,2024-04-14,Credit Card,524.89,Webcam
+100052,Wong Mei,wong14@company.co,1491316772,USA,2024-04-05,Net Banking,376.83,Mechanical Keyboard
+100053,Anjali Rao,anjali36@outlook.com,9454437323,India,2024-04-05,UPI,709.07,Mechanical Keyboard
+100054,Tom Hardy,tom65@yahoo.com,83170107375,UK,2024-01-10,Debit Card,108.59,Mechanical Keyboard
+100055,John Smith,not-an-email,27940199,Singapore,2024-06-07,Credit Card,304.44,Laptop Stand
+100056,Liu Wei,liu2@yahoo.com,5652941307,USA,2024-09-16,Credit Card,335.41,USB-C Hub
+100057,John Smith,john51@yahoo.com,46446049,Singapore,2024-06-14,Net Banking,29.3,Desk Lamp
+100058,Rahul Mehta,rahul1@yahoo.com,62611695722,UK,13/45/2024,Wallet,126.86,USB-C Hub
+100059,Wong Mei,wong45@yahoo.com,4282116734,USA,2024-03-27,Credit Card,780.8,Webcam
+100060,John Smith,john82@yahoo.com,39693729306,UK,2024-09-06,Net Banking,296.98,Laptop Stand
+100061,Liu Wei,liu86@gmail.com,51697846,Singapore,2024-05-19,Debit Card,349.21,Desk Lamp
+100062,Wong Mei,wong1@gmail.com,97737972761,UK,2024-02-05,UPI,353.02,Office Chair
+100063,Liu Wei,liu11@yahoo.com,5810862019,India,2024-12-23,Credit Card,167.06,Webcam
+100064,Sara Khan,sara45@gmail.com,94259472,Singapore,2024-05-17,Net Banking,178.53,Monitor Arm
+100065,Kevin Tan,kevin5@outlook.com,32624562,Singapore,2024-05-04,Wallet,53.13,Desk Lamp
+100066,Emma Watson,emma69@outlook.com,65465925517,UK,2024-04-06,Wallet,598.72,Wireless Mouse
+100067,Anjali Rao,,0032496685,USA,2024-01-05,Net Banking,193.4,Wireless Mouse
+100068,Lucy Adams,lucy14@outlook.com,8583694923,India,2024-06-20,Net Banking,139.52,Wireless Mouse
+100069,Priya Nair,priya13@company.co,12464008,Singapore,2024-06-20,COD,469.1,Webcam
+100070,Liu Wei,liu69@gmail.com,0623201098,India,2024-11-07,Debit Card,339.34,USB-C Hub
+100071,Anjali Rao,anjali39@gmail.com,07806671,Singapore,2024-12-21,Net Banking,152.68,Office Chair
+100072,Emma Watson,emma96@outlook.com,4048684431,India,2024-09-01,Debit Card,219.39,Mechanical Keyboard
+100073,Wong Mei,wong25@outlook.com,65936877,Singapore,2024-09-23,Credit Card,688.16,USB-C Hub
+100074,Anjali Rao,anjali51@yahoo.com,99192200,Singapore,2024-02-04,Wallet,744.22,Desk Lamp
+100075,Aarav Shah,not-an-email,0101953816,India,2024-02-08,Debit Card,174.48,Wireless Mouse
+100076,Anjali Rao,anjali13@company.co,2134556405,India,2024-05-10,Credit Card,576.87,Desk Lamp
+100077,Anjali Rao,anjali53@gmail.com,06815708931,UK,2024-10-27,UPI,148.74,Wireless Mouse
+100078,Liu Wei,liu45@gmail.com,7172795849,USA,2024-03-10,Debit Card,751.56,Mechanical Keyboard
+100079,John Smith,john90@company.co,8155166160,India,2024-06-07,UPI,221.61,Laptop Stand
+100080,James Wilson,james69@yahoo.com,99059582,Singapore,2024-08-22,Wallet,597.46,Laptop Stand
+100081,Sara Khan,sara43@yahoo.com,7383449223,USA,2024-12-11,Wallet,424.91,Laptop Stand
+100082,Tom Hardy,tom22@gmail.com,13622446,Singapore,2024-05-07,Credit Card,515.81,Office Chair
+100083,James Wilson,james2@gmail.com,66384702496,UK,2024-01-24,Debit Card,727.78,USB-C Hub
+100084,Sara Khan,sara87@yahoo.com,21765416362,UK,2024-05-28,Net Banking,393.95,Wireless Mouse
+100085,Wong Mei,wong2@outlook.com,67104832385,UK,2024-02-28,Wallet,373.58,Mechanical Keyboard
+100086,Lucy Adams,lucy53@outlook.com,7326819504,India,2024-05-13,Net Banking,63.28,Office Chair
+100087,Lucy Adams,lucy14@outlook.com,34683673221,UK,2024-11-07,Net Banking,519.13,Mechanical Keyboard
+100088,Lucy Adams,,48275346,Singapore,2024-11-09,Net Banking,547.87,Webcam
+100089,Lucy Adams,lucy84@yahoo.com,4577691524,USA,2024-07-02,Credit Card,664.9,Desk Lamp
+100090,Lucy Adams,lucy85@gmail.com,03144919,Singapore,2024-03-28,Debit Card,160.75,Webcam
+100091,David Brown,david69@company.co,29918437,Singapore,2024-12-07,Wallet,76.71,Webcam
+100092,Emma Watson,emma54@outlook.com,3277807727,India,2024-04-16,Debit Card,438.54,Wireless Mouse
+100093,James Wilson,james86@company.co,4756612500,USA,2024-10-02,COD,593.18,Desk Lamp
+100094,Neha Verma,neha97@company.co,2036251557,India,2024-09-18,Debit Card,238.06,Desk Lamp
+100095,Anjali Rao,anjali46@outlook.com,7658485371,India,2024-06-07,UPI,574.85,Laptop Stand
+100096,Liu Wei,liu93@company.co,8689064100,India,2024-04-27,Net Banking,492.82,Wireless Mouse
+100097,Priya Nair,priya28@gmail.com,07212061052,UK,2024-05-18,COD,217.53,Monitor Arm
+100098,Kevin Tan,kevin56@gmail.com,9907980169,India,2024-12-13,Net Banking,67.77,USB-C Hub
+100099,Neha Verma,neha71@company.co,11732060,Singapore,2024-01-22,COD,110.51,Office Chair
+100100,Priya Nair,priya3@company.co,4937205214,India,2024-11-18,COD,406.01,Monitor Arm
+100101,Liu Wei,liu8@gmail.com,0916449279,India,2024-01-11,UPI,759.78,Webcam
+100102,Priya Nair,priya47@gmail.com,26767495,Singapore,2024-05-09,Credit Card,503.15,Desk Lamp
+100103,Priya Nair,priya75@outlook.com,6366693740,India,2024-06-09,UPI,346.66,Wireless Mouse
+100104,Priya Nair,priya71@outlook.com,75818876,Singapore,2024-04-26,COD,746.4,Mechanical Keyboard
+100105,Rahul Mehta,rahul91@company.co,3490678185,India,2024-02-08,Net Banking,469.98,Monitor Arm
+100106,Neha Verma,neha25@yahoo.com,3312459956,USA,2024-09-28,Debit Card,208.35,Webcam
+100107,Lucy Adams,lucy11@company.co,2590548901,India,2024-01-07,Wallet,396.76,Mechanical Keyboard
+100108,Grace Lim,grace58@gmail.com,9924053261,USA,2024-01-02,Credit Card,452.54,Webcam
+100109,Rahul Mehta,rahul91@gmail.com,1459318627,India,2024-03-12,Debit Card,793.5,Mechanical Keyboard
+100110,Lucy Adams,lucy71@gmail.com,0048701250,USA,2024-04-22,COD,249.55,Webcam
+100111,Neha Verma,neha48@outlook.com,4615762732,India,2024-11-01,Net Banking,578.02,Mechanical Keyboard
+100112,Sara Khan,sara80@gmail.com,52716017,Singapore,2024-06-11,Debit Card,389.87,Desk Lamp
+100113,Liu Wei,liu92@yahoo.com,78272466,Singapore,2024-04-05,Credit Card,227.82,Monitor Arm
+100114,Tom Hardy,tom14@company.co,57712803,Singapore,2024-09-16,UPI,108.56,Mechanical Keyboard
+100115,Tom Hardy,tom31@yahoo.com,16462042078,UK,2024-06-17,Debit Card,362.76,Monitor Arm
+100116,Liu Wei,liu28@company.co,49222832391,UK,2024-02-20,COD,403.95,Monitor Arm
+100117,David Brown,david26@outlook.com,01860855,Singapore,13/45/2024,COD,693.64,Webcam
+100118,Neha Verma,neha86@yahoo.com,43295025990,UK,2024-06-17,Net Banking,-775.46,Office Chair
+100119,Kevin Tan,kevin74@company.co,04177808,Singapore,2024-09-05,Credit Card,206.18,Office Chair
+100120,Wong Mei,wong40@gmail.com,48001340,Singapore,2024-10-21,Wallet,379.19,Mechanical Keyboard
+100121,Lucy Adams,lucy92@gmail.com,2041779841,India,2024-02-04,Net Banking,709.28,Mechanical Keyboard
+100122,James Wilson,james22@company.co,06699806,Singapore,2024-01-25,UPI,280.76,Mechanical Keyboard
+100123,Kevin Tan,kevin72@company.co,05825360518,UK,2024-03-03,UPI,354.94,Wireless Mouse
+100124,Rahul Mehta,rahul82@company.co,00094948091,UK,2024-05-04,Wallet,25.73,Mechanical Keyboard
+100125,Emma Watson,emma45@outlook.com,2109841798,USA,2024-03-15,Credit Card,416.63,Monitor Arm
+100126,Tom Hardy,tom95@yahoo.com,1847993638,USA,2024-12-12,Net Banking,715.07,Monitor Arm
+100127,Anjali Rao,anjali32@gmail.com,53388696052,UK,2024-04-11,Wallet,270.5,Monitor Arm
+100128,Anjali Rao,anjali99@gmail.com,02819570,Singapore,2024-09-13,Net Banking,292.98,Office Chair
+100129,Grace Lim,grace86@outlook.com,52399481,Singapore,2024-12-28,COD,738.8,Webcam
+100130,Grace Lim,grace1@gmail.com,68917692,Singapore,2024-07-28,UPI,700.12,Office Chair
+100131,James Wilson,james93@outlook.com,54568896507,UK,2024-07-15,UPI,159.61,Monitor Arm
+100132,Rahul Mehta,rahul12@yahoo.com,55935360004,UK,2024-10-16,UPI,737.44,Monitor Arm
+100133,Grace Lim,grace60@company.co,50957018316,UK,2024-06-17,Net Banking,524.1,Laptop Stand
+100134,Neha Verma,neha57@company.co,99581255514,UK,2024-09-06,Credit Card,529.9,Monitor Arm
+100135,Wong Mei,,38362099159,UK,2024-11-21,COD,48.22,USB-C Hub
+100136,Anjali Rao,anjali39@gmail.com,6190032789,India,2024-05-28,COD,718.02,Laptop Stand
+100137,Emma Watson,emma21@yahoo.com,88101128779,UK,2024-07-26,Credit Card,525.33,Desk Lamp
+100138,Lucy Adams,lucy22@outlook.com,04191537,Singapore,2024-10-13,Credit Card,57.92,USB-C Hub
+100139,James Wilson,james80@gmail.com,3330292507,India,2024-05-14,Wallet,212.79,Webcam
+100140,Sara Khan,sara87@company.co,9364670312,India,2024-03-12,Net Banking,161.44,Monitor Arm
+100141,Emma Watson,not-an-email,6561165836,USA,2024-04-15,UPI,285.42,USB-C Hub
+100142,Kevin Tan,kevin31@yahoo.com,2134828773,India,2024-03-12,UPI,184.93,USB-C Hub
+100143,Anjali Rao,anjali65@company.co,33724979,Singapore,2024-06-18,Debit Card,-332.26,Mechanical Keyboard
+100144,John Smith,john95@outlook.com,6092406123,India,2024-06-07,COD,714.69,Office Chair
+100145,Anjali Rao,,4134264567,USA,2024-11-21,Debit Card,750.34,Laptop Stand
+100146,Grace Lim,not-an-email,7365124149,USA,2024-12-08,COD,546.77,USB-C Hub
+100147,Grace Lim,grace97@yahoo.com,42608429,Singapore,2024-04-19,Net Banking,577.56,Monitor Arm
+100148,Aarav Shah,aarav98@gmail.com,4099031053,USA,2024-06-24,Credit Card,342.53,USB-C Hub
+100149,Tom Hardy,tom45@gmail.com,67587803,Singapore,2024-07-22,Wallet,679.55,Laptop Stand
+100150,Liu Wei,liu23@outlook.com,82384302,Singapore,2024-06-12,Net Banking,87.64,Monitor Arm
+100151,Neha Verma,neha91@yahoo.com,30872542299,UK,2024-04-11,COD,655.08,USB-C Hub
+100152,Priya Nair,priya99@company.co,63140573,Singapore,2024-01-02,UPI,253.56,Office Chair
+100153,Emma Watson,emma42@yahoo.com,77954281007,UK,2024-08-03,Bitcoin,577.96,Monitor Arm
+100154,Grace Lim,grace25@company.co,85051494312,UK,2024-12-01,Credit Card,622.93,Laptop Stand
+100155,Wong Mei,wong93@gmail.com,49562553,Singapore,2024-06-05,Wallet,736.97,Monitor Arm
+100156,Emma Watson,emma7@company.co,3767249912,India,13/45/2024,Debit Card,123.57,USB-C Hub
+100157,James Wilson,james25@company.co,3500986,India,2024-11-02,Wallet,572.96,Desk Lamp
+100158,Wong Mei,wong49@yahoo.com,4079593718,India,2024-06-17,Net Banking,351.27,Laptop Stand
+100159,Liu Wei,liu78@outlook.com,4996572458,India,2024-11-01,Debit Card,189.65,Webcam
+100160,Lucy Adams,lucy47@company.co,83976413,Singapore,2024-03-07,Wallet,603.63,Mechanical Keyboard
+100161,Emma Watson,emma68@yahoo.com,4738738918,USA,2024-10-19,Credit Card,683.46,Office Chair
+100162,Emma Watson,not-an-email,68239712,Singapore,2024-06-25,Wallet,60.18,Mechanical Keyboard
+100163,Aarav Shah,aarav59@yahoo.com,4126193915,India,2024-03-12,COD,675.56,Wireless Mouse
+100164,Sara Khan,sara66@outlook.com,8570951585,India,2024-10-04,Credit Card,741.41,Mechanical Keyboard
+100165,James Wilson,james75@gmail.com,71071142,Singapore,2024-03-18,UPI,700.89,USB-C Hub
+100166,Tom Hardy,tom2@company.co,0527870012,USA,2024-10-27,COD,548.42,USB-C Hub
+100167,James Wilson,james30@company.co,98155834,Singapore,2024-03-19,Wallet,49.27,Laptop Stand
+100168,Kevin Tan,kevin50@company.co,55059753037,UK,2024-10-02,COD,129.48,Laptop Stand
+100169,John Smith,john46@outlook.com,9989208136,USA,2024-11-19,COD,92.71,Monitor Arm
+100170,Priya Nair,priya39@gmail.com,55835865,Singapore,2024-01-23,UPI,542.33,Webcam
+100171,Sara Khan,sara20@outlook.com,23076769,Singapore,2024-05-06,Wallet,67.07,Monitor Arm
+100172,Kevin Tan,kevin25@gmail.com,9192495756,USA,2024-12-28,Credit Card,673.29,Desk Lamp
+100173,Tom Hardy,tom98@gmail.com,2430306739,USA,2024-05-28,Wallet,523.75,Mechanical Keyboard
+100174,Priya Nair,priya11@gmail.com,1952034805,India,2024-01-07,UPI,271.5,Wireless Mouse
+100175,Kevin Tan,kevin8@yahoo.com,60195796,UK,2024-01-11,Wallet,528.46,Desk Lamp
+100176,Wong Mei,wong3@gmail.com,2328155658,USA,2024-11-19,Wallet,135.43,Desk Lamp
+100177,Neha Verma,neha83@gmail.com,4878458842,USA,2024-05-01,Wallet,388.47,Desk Lamp
+100178,Rahul Mehta,rahul4@gmail.com,92108838,Singapore,2024-03-09,Wallet,302.0,Laptop Stand
+100179,Aarav Shah,aarav91@outlook.com,37735,Singapore,2024-06-26,Credit Card,99.63,Wireless Mouse
+100180,Lucy Adams,lucy30@gmail.com,96663040463,UK,2024-04-12,Debit Card,270.95,USB-C Hub
+100181,Neha Verma,neha73@yahoo.com,2742441507,USA,2024-04-06,UPI,550.98,Webcam
+100182,David Brown,david6@outlook.com,7262401202,India,2024-05-05,Wallet,592.77,Office Chair
+100183,Rahul Mehta,rahul54@gmail.com,56509330028,UK,2024-10-08,Wallet,352.94,Office Chair
+100184,Kevin Tan,kevin15@gmail.com,1728602382,India,2024-11-24,Wallet,408.07,Office Chair
+100185,John Smith,,31420441038,UK,2024-01-14,Wallet,762.26,Monitor Arm
+100186,James Wilson,james71@outlook.com,5646658662,India,2024-07-25,Net Banking,707.12,Laptop Stand
+100187,Sara Khan,sara89@outlook.com,9633119006,India,2024-12-18,UPI,552.61,Webcam
+100188,James Wilson,james61@gmail.com,7859863,USA,2024-07-17,UPI,496.06,Desk Lamp
+100189,Tom Hardy,tom61@outlook.com,58979321,Singapore,2024-09-12,Wallet,175.8,Laptop Stand
+100190,Wong Mei,wong85@yahoo.com,72056561,Singapore,2024-07-05,COD,212.41,Office Chair
+100191,James Wilson,james36@gmail.com,6471772820,USA,2024-11-05,UPI,398.69,Mechanical Keyboard
+100192,Rahul Mehta,rahul3@outlook.com,8309409248,USA,13/45/2024,UPI,204.84,Webcam
+100193,John Smith,john17@yahoo.com,64950765046,UK,2024-07-21,Wallet,651.5,Desk Lamp
+100194,David Brown,david9@outlook.com,35117668,Singapore,2024-07-16,Bitcoin,609.27,Wireless Mouse
+100195,James Wilson,james54@company.co,72176728033,UK,2024-07-18,Credit Card,741.74,Monitor Arm
+100196,James Wilson,james12@gmail.com,31901713970,UK,2024-11-07,COD,278.44,Wireless Mouse
+100197,Priya Nair,priya7@company.co,25538028484,UK,2024-02-11,Net Banking,215.19,Monitor Arm
+100198,Liu Wei,liu39@outlook.com,36684432038,UK,2024-11-12,Net Banking,530.21,Laptop Stand
+100199,David Brown,david91@company.co,8050816950,USA,2024-05-08,Net Banking,243.85,Mechanical Keyboard
+100200,Rahul Mehta,rahul27@company.co,30261021972,UK,2024-01-24,Wallet,593.7,Laptop Stand
+100201,David Brown,david19@yahoo.com,3817131063,USA,2024-11-27,UPI,569.37,Webcam
+100202,Liu Wei,liu6@yahoo.com,27439582,Singapore,2024-05-09,UPI,445.75,Mechanical Keyboard
+100203,Rahul Mehta,rahul42@gmail.com,62438137,Singapore,2024-03-24,Bitcoin,352.44,USB-C Hub
+100204,Emma Watson,emma84@yahoo.com,8814750713,USA,2024-08-09,UPI,484.25,Office Chair
+100205,Tom Hardy,tom75@yahoo.com,40991053240,UK,2024-03-11,UPI,367.95,Mechanical Keyboard
+100206,Wong Mei,wong39@gmail.com,1871812967,USA,2024-01-02,Credit Card,417.99,Office Chair
+100207,Grace Lim,grace10@outlook.com,52521507,Singapore,2024-05-05,UPI,-88.8,Mechanical Keyboard
+100208,Tom Hardy,tom42@gmail.com,73298084534,UK,2024-07-18,Debit Card,790.61,Mechanical Keyboard
+100209,Emma Watson,emma14@gmail.com,07933122,Singapore,2024-05-01,Net Banking,323.71,Office Chair
+100210,John Smith,john30@yahoo.com,3980319510,India,2024-04-20,COD,152.14,Monitor Arm
+100211,Wong Mei,wong41@gmail.com,66013282252,UK,2024-04-07,Debit Card,553.54,Office Chair
+100212,Liu Wei,liu68@company.co,51913056159,UK,2024-03-26,Net Banking,543.08,Webcam
+100213,Liu Wei,liu88@company.co,9266849811,USA,2024-05-25,Debit Card,203.48,Webcam
+100214,Liu Wei,liu85@company.co,65661359640,UK,2024-05-16,Wallet,27.84,Office Chair
+100215,Grace Lim,grace78@company.co,47258315679,UK,2024-01-10,UPI,84.06,Monitor Arm
+100216,Grace Lim,grace16@yahoo.com,30626452523,UK,2024-06-27,Wallet,707.34,USB-C Hub
+100217,David Brown,david51@yahoo.com,8002137945,USA,2024-11-04,Wallet,591.64,USB-C Hub
+100218,Grace Lim,grace66@gmail.com,9574454,USA,2024-11-16,Net Banking,300.52,Wireless Mouse
+100219,Rahul Mehta,rahul40@company.co,8297057204,India,2024-03-07,Wallet,735.63,Wireless Mouse
+100220,Tom Hardy,tom38@yahoo.com,80686167,Singapore,2024-12-12,COD,723.73,Desk Lamp
+100221,Liu Wei,liu18@outlook.com,38024824094,UK,2024-07-25,UPI,770.27,Laptop Stand
+100222,David Brown,david57@outlook.com,61456567413,UK,2024-10-15,Wallet,672.13,Laptop Stand
+100223,Liu Wei,liu36@yahoo.com,8786146568,USA,2024-05-28,COD,110.06,Webcam
+100224,Anjali Rao,anjali78@outlook.com,5431819614,India,2024-03-21,Debit Card,774.33,Office Chair
+100225,Kevin Tan,kevin51@company.co,75522886423,UK,2024-06-22,Credit Card,740.77,Office Chair
+100226,Grace Lim,grace28@company.co,94223381,Singapore,2024-05-02,COD,776.36,USB-C Hub
+100227,Rahul Mehta,rahul92@outlook.com,19984933,Singapore,2024-05-04,UPI,545.67,Office Chair
+100228,Emma Watson,emma28@outlook.com,0727480798,India,2024-10-26,Bitcoin,46.09,Webcam
+100229,Anjali Rao,,89338349,Singapore,2024-09-23,Credit Card,190.04,Laptop Stand
+100230,Grace Lim,grace9@outlook.com,4191668963,USA,2024-11-28,Credit Card,646.27,Desk Lamp
+100231,John Smith,john74@company.co,2679735931,USA,2024-07-06,UPI,611.25,Office Chair
+100232,James Wilson,james91@yahoo.com,3438409015,India,2024-04-14,Credit Card,670.84,Monitor Arm
+100233,Kevin Tan,kevin40@outlook.com,10256071,Singapore,2024-06-04,Debit Card,300.64,Webcam
+100234,Kevin Tan,kevin61@outlook.com,2189486354,India,2024-11-01,Debit Card,572.52,USB-C Hub
+100235,Wong Mei,wong18@company.co,20139860017,UK,2024-01-07,Wallet,434.33,Office Chair
+100236,James Wilson,james99@company.co,3033561192,USA,2024-04-15,Net Banking,464.06,Webcam
+100237,Neha Verma,neha52@yahoo.com,3779217961,India,2024-12-08,Debit Card,18.85,Mechanical Keyboard
+100238,Sara Khan,sara26@gmail.com,0070633089,India,2024-07-09,Credit Card,135.43,Wireless Mouse
+100239,Emma Watson,emma19@yahoo.com,8298518601,India,2024-01-18,COD,659.76,Office Chair
+100240,James Wilson,james86@company.co,0830287313,USA,2024-11-14,Credit Card,495.95,Office Chair
+100241,Emma Watson,emma94@gmail.com,3115444,USA,2024-10-19,UPI,618.5,Wireless Mouse
+100242,Emma Watson,emma67@yahoo.com,6769931000,India,2024-11-22,Debit Card,682.23,USB-C Hub
+100243,Wong Mei,wong57@outlook.com,4244505612,India,2024-08-06,COD,529.88,Webcam
+100244,Tom Hardy,not-an-email,6805385503,USA,2024-06-26,Credit Card,432.63,Office Chair
+100245,Grace Lim,grace47@outlook.com,1817238083,USA,2024-07-17,COD,624.45,Office Chair
+100246,Anjali Rao,anjali92@gmail.com,46129792,Singapore,2024-12-24,UPI,606.21,Mechanical Keyboard
+100247,John Smith,john83@yahoo.com,4992191641,India,2024-02-24,Credit Card,435.51,Office Chair
+100248,Emma Watson,emma83@company.co,84721446,Singapore,2024-07-23,COD,150.98,Office Chair
+100249,Kevin Tan,kevin27@outlook.com,06313554903,UK,2024-02-03,Debit Card,629.22,Monitor Arm
+100250,Liu Wei,liu62@yahoo.com,10641993,Singapore,2024-01-03,UPI,26.63,Laptop Stand
+100251,Lucy Adams,lucy18@yahoo.com,5455281324,USA,2024-07-25,Credit Card,190.83,Mechanical Keyboard
+100252,Lucy Adams,lucy83@yahoo.com,74001653407,UK,13/45/2024,Credit Card,101.26,Webcam
+100253,Neha Verma,neha23@company.co,3670131457,India,2024-08-08,UPI,450.51,Office Chair
+100254,David Brown,david15@company.co,06803828531,UK,2024-02-16,UPI,382.76,Webcam
+100255,John Smith,john81@company.co,51345117,Singapore,2024-08-09,Debit Card,414.99,Wireless Mouse
+100256,Sara Khan,sara86@company.co,9252650523,India,2024-01-20,Net Banking,722.75,Office Chair
+100257,Anjali Rao,anjali18@company.co,3459316020,India,2024-06-16,Debit Card,66.67,Desk Lamp
+100258,David Brown,david25@yahoo.com,73474350625,UK,2024-07-22,COD,33.02,Desk Lamp
+100259,Aarav Shah,aarav78@yahoo.com,49778862,Singapore,2024-05-08,Wallet,109.62,USB-C Hub
+100260,Priya Nair,priya97@outlook.com,02362197,Singapore,2024-07-09,Wallet,534.44,Laptop Stand
+100261,Grace Lim,grace7@gmail.com,6104142261,USA,2024-09-13,UPI,648.53,Office Chair
+100262,Lucy Adams,lucy56@yahoo.com,19496243658,UK,2024-05-22,Credit Card,565.32,Wireless Mouse
+100263,David Brown,david2@outlook.com,77527536138,UK,2024-07-13,Debit Card,721.57,Mechanical Keyboard
+100264,Rahul Mehta,rahul99@company.co,5233410826,USA,2024-10-14,COD,76.07,Webcam
+100265,Lucy Adams,lucy41@company.co,2702651483,USA,2024-11-08,COD,479.86,Mechanical Keyboard
+100266,Tom Hardy,tom9@yahoo.com,9790309868,USA,13/45/2024,Credit Card,641.74,Laptop Stand
+100267,Aarav Shah,aarav30@yahoo.com,24300111,Singapore,2024-04-05,Net Banking,278.26,Desk Lamp
+100268,Neha Verma,neha43@outlook.com,01424119042,UK,2024-12-11,UPI,408.88,Laptop Stand
+100269,Priya Nair,priya50@company.co,4034171192,India,2024-04-26,COD,369.95,Webcam
+100270,John Smith,john73@company.co,62039317,Singapore,2024-04-25,UPI,408.52,Desk Lamp
+100271,Sara Khan,sara29@gmail.com,8437932344,India,2024-03-06,Credit Card,192.65,Desk Lamp
+100272,Rahul Mehta,not-an-email,4095140583,USA,2024-03-06,COD,703.67,Webcam
+100273,Emma Watson,emma88@outlook.com,7841119667,USA,2024-02-09,COD,418.14,Webcam
+100274,Grace Lim,grace69@outlook.com,75901714208,UK,2024-03-03,Net Banking,551.99,Wireless Mouse
+100275,Kevin Tan,kevin67@company.co,1261004281,India,2024-12-03,UPI,143.73,USB-C Hub
+100276,Rahul Mehta,rahul91@company.co,55137811,Singapore,2024-05-24,COD,724.84,Webcam
+100277,Anjali Rao,anjali51@company.co,32371853,Singapore,2024-01-09,Wallet,383.33,Laptop Stand
+100278,Kevin Tan,kevin94@yahoo.com,5360039504,USA,2024-10-02,Credit Card,762.34,Desk Lamp
+100279,Tom Hardy,tom39@outlook.com,5956641306,USA,2024-11-25,Wallet,608.14,Mechanical Keyboard
+100280,Wong Mei,wong40@yahoo.com,4856642385,India,2024-11-27,Credit Card,286.04,Laptop Stand
+100281,Liu Wei,liu44@company.co,77355311,Singapore,2024-02-11,Credit Card,723.89,Wireless Mouse
+100282,John Smith,john95@company.co,0376476497,India,2024-06-12,COD,673.53,Desk Lamp
+100283,John Smith,john58@company.co,6033358519,India,2024-01-15,Wallet,461.85,Wireless Mouse
+100284,John Smith,john68@yahoo.com,48513903562,UK,2024-07-21,COD,75.44,USB-C Hub
+100285,Kevin Tan,kevin63@yahoo.com,8802968,USA,2024-11-18,Credit Card,696.75,Desk Lamp
+100286,David Brown,david65@gmail.com,3872832270,India,2024-07-05,Wallet,554.74,Monitor Arm
+100287,James Wilson,james12@gmail.com,05238438,Singapore,2024-03-08,Wallet,152.28,Mechanical Keyboard
+100288,James Wilson,james35@yahoo.com,6807071186,India,2024-03-11,Net Banking,149.7,Mechanical Keyboard
+100289,Grace Lim,grace26@yahoo.com,3265964423,USA,2024-08-03,Debit Card,-166.6,Desk Lamp
+100290,Wong Mei,wong62@company.co,7977478379,USA,2024-09-05,Wallet,147.81,Office Chair
+100291,John Smith,john13@company.co,56556279800,UK,2024-12-16,UPI,414.49,USB-C Hub
+100292,Wong Mei,wong88@gmail.com,2565993528,USA,2024-09-13,COD,158.19,Office Chair
+100293,Kevin Tan,,7458058857,India,2024-02-11,UPI,318.89,Monitor Arm
+100294,John Smith,john81@outlook.com,80454726013,UK,2024-04-02,COD,647.38,Laptop Stand
+100295,Liu Wei,liu34@company.co,11288126,Singapore,2024-04-02,COD,405.04,USB-C Hub
+100296,Priya Nair,priya5@outlook.com,10210052,Singapore,2024-02-15,Debit Card,99.08,Mechanical Keyboard
+100297,Lucy Adams,lucy56@gmail.com,56647370,Singapore,2024-11-23,Debit Card,144.97,Laptop Stand
+100298,James Wilson,james57@gmail.com,8907709568,India,2024-03-28,Credit Card,733.15,Laptop Stand
+100299,Wong Mei,wong65@gmail.com,80563966579,UK,2024-10-06,UPI,717.6,Mechanical Keyboard
+100300,Aarav Shah,aarav41@outlook.com,84952987,Singapore,2024-05-28,Credit Card,401.25,Wireless Mouse
+100301,Grace Lim,grace76@outlook.com,8601921641,India,13/45/2024,Net Banking,361.81,Monitor Arm
+100302,Lucy Adams,lucy5@gmail.com,74314453888,UK,2024-07-25,Wallet,558.74,Monitor Arm
+100303,Rahul Mehta,,0240982563,USA,2024-05-27,Wallet,41.11,Webcam
+100304,Liu Wei,liu60@yahoo.com,9714592212,India,2024-09-09,UPI,143.93,Mechanical Keyboard
+100305,Tom Hardy,tom8@outlook.com,32941689,Singapore,2024-08-07,Credit Card,341.82,Webcam
+100306,Rahul Mehta,rahul84@yahoo.com,7783428185,India,2024-07-06,Debit Card,720.62,Webcam
+100307,Lucy Adams,lucy71@gmail.com,7952515612,USA,2024-08-19,UPI,773.95,USB-C Hub
+100308,Kevin Tan,kevin41@gmail.com,37147595,Singapore,2024-08-21,Debit Card,441.44,Laptop Stand
+100309,Anjali Rao,anjali91@outlook.com,39160381,Singapore,2024-04-17,Wallet,535.13,Mechanical Keyboard
+100310,Emma Watson,,9040614590,USA,2024-09-14,UPI,723.49,Laptop Stand
+100311,Wong Mei,wong14@yahoo.com,31498566,Singapore,2024-12-01,Bitcoin,483.3,USB-C Hub
+100312,Priya Nair,priya47@company.co,0006986255,USA,2024-09-05,UPI,736.5,Desk Lamp
+100313,Wong Mei,wong20@yahoo.com,21912489,Singapore,2024-10-04,Wallet,404.81,Webcam
+100314,Liu Wei,liu55@yahoo.com,2303531796,India,2024-07-11,Net Banking,615.61,Mechanical Keyboard
+100315,James Wilson,james5@yahoo.com,9231415151,India,2024-07-25,UPI,73.24,Webcam
+100316,Wong Mei,wong56@outlook.com,51862907,Singapore,2024-02-28,COD,523.7,Laptop Stand
+100317,Anjali Rao,,0183862336,India,2024-05-22,Net Banking,86.79,Webcam
+100318,Rahul Mehta,rahul26@gmail.com,61845534,Singapore,2024-11-22,UPI,189.73,USB-C Hub
+100319,John Smith,john11@yahoo.com,10834168743,UK,2024-02-22,Net Banking,456.74,Webcam
+100320,Priya Nair,priya9@yahoo.com,76202901153,UK,2024-01-08,Wallet,759.51,Monitor Arm
+100321,Grace Lim,grace21@outlook.com,7720218632,USA,2024-11-28,UPI,577.72,Office Chair
+100322,Sara Khan,sara20@gmail.com,0514958979,India,2024-09-07,UPI,422.21,Webcam
+100323,Lucy Adams,not-an-email,89394828,Singapore,2024-01-14,Net Banking,536.36,Laptop Stand
+100324,Tom Hardy,tom99@gmail.com,7587388684,USA,2024-05-13,COD,40.0,Monitor Arm
+100325,James Wilson,james91@outlook.com,47515336,Singapore,2024-11-24,COD,215.81,Desk Lamp
+100326,Liu Wei,liu47@outlook.com,6069843557,USA,2024-02-24,Bitcoin,593.63,Webcam
+100327,Tom Hardy,tom6@company.co,25674625,Singapore,2024-03-21,Debit Card,574.54,Desk Lamp
+100328,Kevin Tan,kevin23@gmail.com,06632581,Singapore,2024-02-09,Net Banking,415.75,Monitor Arm
+100329,Rahul Mehta,rahul49@yahoo.com,05155209330,UK,13/45/2024,Wallet,494.63,Monitor Arm
+100330,Sara Khan,sara76@company.co,95109589,Singapore,2024-02-17,Net Banking,111.04,Mechanical Keyboard
+100331,Lucy Adams,lucy30@gmail.com,15636359360,UK,2024-09-26,Wallet,651.21,Monitor Arm
+100332,James Wilson,james7@gmail.com,67399297862,UK,2024-02-09,COD,360.73,Office Chair
+100333,Aarav Shah,aarav12@gmail.com,12506687,Singapore,2024-05-23,Bitcoin,420.14,Laptop Stand
+100334,Emma Watson,emma38@outlook.com,83365599894,UK,2024-05-25,Credit Card,500.24,Desk Lamp
+100335,Kevin Tan,kevin43@yahoo.com,1526053602,USA,2024-11-07,COD,432.25,Desk Lamp
+100336,Wong Mei,wong22@company.co,50063,Singapore,2024-08-18,Net Banking,643.67,Laptop Stand
+100337,Wong Mei,wong83@outlook.com,82928548,Singapore,2024-09-05,COD,394.45,Office Chair
+100338,Anjali Rao,anjali70@yahoo.com,9937592577,USA,13/45/2024,Credit Card,527.47,Office Chair
+100339,Priya Nair,priya9@outlook.com,2800937178,India,2024-04-28,Debit Card,174.38,Desk Lamp
+100340,Kevin Tan,kevin9@outlook.com,10910244,Singapore,2024-05-24,Credit Card,698.0,Webcam
+100341,Aarav Shah,aarav94@gmail.com,4341879926,USA,2024-12-18,Net Banking,310.7,Webcam
+100342,Tom Hardy,tom96@outlook.com,83246031,Singapore,2024-04-15,UPI,377.28,Desk Lamp
+100343,Lucy Adams,lucy27@company.co,2576282627,India,2024-09-07,Debit Card,528.14,Mechanical Keyboard
+100344,Tom Hardy,tom45@outlook.com,1746993560,India,2024-05-09,Debit Card,448.43,Laptop Stand
+100345,Anjali Rao,anjali87@gmail.com,67663126,Singapore,2024-03-17,Debit Card,264.44,USB-C Hub
+100346,Emma Watson,emma93@yahoo.com,93279837,Singapore,2024-11-17,Net Banking,671.9,Wireless Mouse
+100347,James Wilson,james99@gmail.com,91863493,Singapore,2024-10-06,COD,287.21,Office Chair
+100348,Wong Mei,wong20@outlook.com,4810903331,India,2024-05-09,Credit Card,221.37,Laptop Stand
+100349,James Wilson,james48@yahoo.com,3613015177,USA,2024-01-08,Debit Card,290.31,Desk Lamp

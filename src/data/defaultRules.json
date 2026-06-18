@@ -1,0 +1,55 @@
+{
+  "countries": {
+    "India": {
+      "phone_length": 10,
+      "phone_prefix": null,
+      "date_formats": ["%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"]
+    },
+    "Singapore": {
+      "phone_length": 8,
+      "phone_prefix": null,
+      "date_formats": ["%Y-%m-%d", "%d/%m/%Y"]
+    },
+    "USA": {
+      "phone_length": 10,
+      "phone_prefix": null,
+      "date_formats": ["%Y-%m-%d", "%m/%d/%Y"]
+    },
+    "UK": {
+      "phone_length": 11,
+      "phone_prefix": "0",
+      "date_formats": ["%Y-%m-%d", "%d/%m/%Y"]
+    },
+    "default": {
+      "phone_length": 10,
+      "phone_prefix": null,
+      "date_formats": ["%Y-%m-%d"]
+    }
+  },
+  "payment_modes": {
+    "allowed": [
+      "Credit Card",
+      "Debit Card",
+      "UPI",
+      "Net Banking",
+      "Wallet",
+      "COD"
+    ]
+  },
+  "general": {
+    "require_email": true,
+    "validate_email_format": true,
+    "check_duplicate_order_id": true,
+    "amount_must_be_positive": true,
+    "chunk_size": 5000
+  },
+  "quality_score_weights": {
+    "missing_field": 1.0,
+    "invalid_phone": 2.0,
+    "invalid_date": 2.0,
+    "invalid_email": 1.5,
+    "invalid_amount": 1.5,
+    "duplicate_record": 1.5,
+    "invalid_payment_mode": 1.0
+  }
+}
